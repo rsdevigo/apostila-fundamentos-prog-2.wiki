@@ -64,3 +64,6 @@ while (i <= 100) {
 }
 </script>
 ```
+
+### Exercícios
+
