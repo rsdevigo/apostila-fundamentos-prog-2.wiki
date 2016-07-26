@@ -1,5 +1,3 @@
-# Fundamentos de Lógica e Programação de Computadores 2
-
 ## Índice
 
 * **Estrutura de repetição**
