@@ -26,7 +26,11 @@ Mas algo que é fundamental da computação, é a capacidade de executar um conj
 
 A linguagem JavaScript possui pelo menos três instruções que representam estruturas de repetições, a seguir veremos a instrução **Enquanto** (_while_)
 
-## Enquanto
+## Enquanto (while)
+
+O formato geral da estrutura de repetição ``while`` é como fluxograma a seguir:
 
 ### Fluxograma
+
+![While Fluxograma](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/while.png)
 
