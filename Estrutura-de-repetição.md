@@ -65,6 +65,31 @@ while (i <= 100) {
 
 ### Exercícios
 
+1. Dado um inteiro positivo n, somar os n primeiros inteiros positivos.
+1. Dado n, imprimir os n primeiros naturais ímpares.
+1. Dado n inteiro positivo, calcular n!.
+1. Dado n, imprimir as n primeiras potências de 2.
+1. Dados x inteiro e n um natural, calcular x<sup>n</sup>
+1. Dado um inteiro positivo n e uma seqüência de n inteiros, somar esses n números.
+1. Dado um inteiro positivo n e uma seqüência de n números inteiros, determinar a soma
+dos números inteiros positivos da seqüência.
+1. Dado um inteiro positivo n e uma seqüência de n inteiros, somar os números pares e os
+números ímpares.
+1. Durante os 31 dias do mês de março foram tomadas as temperaturas médias diárias de
+Campo Grande, MS. Determinar o número de dias desse mês com temperaturas abaixo
+de zero.
+1. Dado um inteiro positivo n e uma seqüência de n inteiros, determinar quantos números
+da seqüência são positivos e quantos são não-positivos. Um número é não-positivo se é
+negativo ou se é igual a 0 (zero).
+1. Dado um inteiro positivo n e uma seqüência de n inteiros, determinar quantos números
+da seqüência são pares e quantos são ímpares.
+1. Uma loja de discos anota diariamente durante o mês de abril a quantidade de discos vendidos.
+Determinar em que dia desse mês ocorreu a maior venda e qual foi a quantidade
+de discos vendida nesse dia.
+1. Dados o número n de estudantes de uma turma de Fundamentos de Lógica e Programação de Computadores 2 e suas
+notas de primeira prova, determinar a maior e a menor nota obtidas por essa turma, onde
+a nota mínima é 0 e a nota máxima é 100.
+
 ## Para (for)
 
 O formato geral da estrutura de repetição **para** é como o fluxograma a seguir:
@@ -104,3 +129,12 @@ for (var i = 1; i <= 100; i = i + 1) {
 
 ### Exercícios
 
+1. Dado um número inteiro não-negativo n, escreva um programa que determine quantos
+dígitos o número n possui.
+1. Dado um número inteiro positivo n que não contém um dígito 0, imprimi-lo na ordem
+inversa de seus dígitos.
+1.  Dizemos que um número natural n com pelo menos 2 algarismos é palíndromo se
+    * o primeiro algarismo de n é igual ao seu último algarismo;
+    * o segundo algarismo de n é igual ao se penúltimo algarismo;
+    * e assim sucessivamente.
+    * Dado um número natural n, n > 10, verificar se n é palíndromo.
