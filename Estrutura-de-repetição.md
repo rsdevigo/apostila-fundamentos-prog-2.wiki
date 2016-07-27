@@ -1,4 +1,4 @@
-# Estrutura enquanto
+# Estrutura de repetição
 
 ## Motivação
 
@@ -47,11 +47,11 @@ while(condição) {
 }
 </script>
 ```
-Onde a ``while`` é a palavra reservada da linguagem JavaScript, ``condição`` é uma expressão lógica que é envolvida por parênteses que é avaliada e possui um valor de ``verdadeiro`` e ``falso``, a ``instrução1`` até a ``instruçãon`` é o bloco de código delimitado por ``{`` e ``}``. Tal como as estruturas de condição se o bloco de código vinculado à estrutura de repetição possui apenas uma instrução o uso de ``{}`` é opcional.
+Onde ``while`` é a palavra reservada da linguagem JavaScript, ``condição`` é uma expressão lógica que é envolvida por parênteses que é avaliada e possui um valor de ``verdadeiro`` e ``falso`` e a ``instrução1`` até a ``instruçãon`` é o bloco de código delimitado por ``{`` e ``}``. Tal como as estruturas de condição se o bloco de código vinculado à estrutura de repetição possui apenas uma instrução o uso de ``{}`` é opcional.
 
 ### Funcionamento do While
 Quando um programa encontra a palavra reservada ``while`` no código, a expressão ``condição`` é avaliada. Se o resultado for verdadeiro, o programa desvia o fluxo de execução para o bloco de código interno à estrutura de repetição. 
-Então as instruções deste bloco são executadas uma a uma até a última delas. Quando finaliza a execução desse bloco o fluxo de execução é desviado para a palavra reservada ``while`` e é realizado uma nova avaliação da expressão condição se o resultado for verdadeiro o bloco de código interno é executado novamente e isso se repete enquanto a avaliação da expressão ``condição`` possuir o valor ``verdadeiro``. Caso a avaliação da expressão ``condição`` possuir o valor falso o fluxo de execução do programa é desviado para a primeira instrução após o bloco de código delimitado pelas chaves da estrutura de repetição.
+Então as instruções deste bloco são executadas uma a uma até a última delas. Quando finaliza a execução desse bloco o fluxo de execução é desviado para a palavra reservada ``while`` e é realizado uma nova avaliação da expressão ``condição`` se o resultado for verdadeiro o bloco de código interno é executado novamente e isso se repete enquanto a avaliação da expressão ``condição`` possuir o valor ``verdadeiro``. Caso a avaliação da expressão ``condição`` possuir o valor falso o fluxo de execução do programa é desviado para a primeira instrução após o bloco de código delimitado pelas chaves da estrutura de repetição.
 
 ### Exemplo de uso
 ```javascript
@@ -61,6 +61,45 @@ var i = 1
 while (i <= 100) {
  console.log(i);
  i = i + 1
+}
+</script>
+```
+
+### Exercícios
+
+## Para (for)
+
+O formato geral da estrutura de repetição **para** é como fluxograma a seguir:
+
+### Fluxograma
+
+![Para Fluxograma](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/for.png)
+
+A seguir um pedaço de código em JavaScript que implementa o uso da estrutura de repetição **para**:
+
+```javascript
+<script>
+for(inicialização; condição; passo) {
+ instrução1;
+ instrução2;
+ instrução3;
+ ...
+ instruçãon
+}
+</script>
+```
+Onde ``for`` é a palavra reservada da linguagem JavaScript, ``inicialização`` é uma instrução que é executada para inicializar o iterador ou a sentinela do laço, ``condição`` é uma expressão lógica que é avaliada e possui um valor de ``verdadeiro`` e ``falso``, e ``passo`` é a instrução que fica responsável por atualizar o iterador ou sentinela e a ``instrução1`` até a ``instruçãon`` é o bloco de código delimitado por ``{`` e ``}``. Tal como as estruturas de condição se o bloco de código vinculado à estrutura de repetição possui apenas uma instrução o uso de ``{}`` é opcional.
+
+### Funcionamento do For
+Quando um programa encontra a palavra reservada ``for`` no código, instrução ``inicialização`` é executado e então a expressão ``condição`` é avaliada. Se o resultado for verdadeiro, o programa desvia o fluxo de execução para o bloco de código interno à estrutura de repetição. 
+Então as instruções deste bloco são executadas uma a uma até a última delas. Quando finaliza a execução desse bloco a instrução ``passo`` é executada e o fluxo de execução é desviado para a palavra reservada ``for`` e é realizado uma nova avaliação da expressão ``condição`` se o resultado for verdadeiro o bloco de código interno é executado novamente e isso se repete enquanto a avaliação da expressão ``condição`` possuir o valor ``verdadeiro``. Caso a avaliação da expressão ``condição`` possuir o valor falso o fluxo de execução do programa é desviado para a primeira instrução após o bloco de código delimitado pelas chaves da estrutura de repetição.
+
+### Exemplo de uso
+```javascript
+<script>
+// Imprima os 100 primeiros números inteiros positivos
+for (var i = 1; i <= 100; i = i + 1) {
+ console.log(i);
 }
 </script>
 ```
