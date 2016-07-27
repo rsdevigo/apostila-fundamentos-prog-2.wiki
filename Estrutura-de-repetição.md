@@ -28,7 +28,7 @@ A linguagem JavaScript possui pelo menos três instruções que representam estr
 
 ## Enquanto (while)
 
-O formato geral da estrutura de repetição **enquanto** é como fluxograma a seguir:
+O formato geral da estrutura de repetição **enquanto** é como o fluxograma a seguir:
 
 ### Fluxograma
 
@@ -69,7 +69,7 @@ while (i <= 100) {
 
 ## Para (for)
 
-O formato geral da estrutura de repetição **para** é como fluxograma a seguir:
+O formato geral da estrutura de repetição **para** é como o fluxograma a seguir:
 
 ### Fluxograma
 
