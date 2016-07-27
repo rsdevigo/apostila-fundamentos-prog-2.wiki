@@ -1,7 +1,7 @@
 # Fundamentos de Lógica e Programação de Computação 2
 
 ## Índice
-
+* **Guia de estilo**
 * **Estrutura de repetição**
 * **Vetores, matrizes e estrutura de armazenamentos de dados**
 * **Cadeias de caracteres** 
