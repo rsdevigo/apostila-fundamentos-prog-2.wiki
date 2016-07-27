@@ -1,5 +1,3 @@
-# Estrutura de repetição
-
 ## Motivação
 
 Suponha que alguém queira escrever um programa que imprima os dez primeiros números inteiros positivos, apesar de ser um problema simples e nada útil, serve como exemplo para a motivação do uso da estrutura de repetição. No código abaixo segue como seria esse programa com o que vimos até então:
