@@ -32,6 +32,14 @@ O formato geral da estrutura de repetição **enquanto** é como o fluxograma a 
 
 ![While Fluxograma](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/while.png)
 
+Em português estruturado ficaria:
+
+```
+enquanto <condição de repetição> faca
+ <bloco de instruções>
+fim enquanto
+```
+
 A seguir um pedaço de código em JavaScript que implementa o uso da estrutura de repetição **enquanto**:
 
 ```javascript
@@ -97,6 +105,14 @@ O formato geral da estrutura de repetição **para** é como o fluxograma a segu
 ### Fluxograma
 
 ![Para Fluxograma](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/for.png)
+
+Em português estruturado ficaria:
+
+```
+para <váriavel de controle> de <valor inicial> até <valor final> passo <incremento> faca
+ <bloco de instruções>
+fim para
+```
 
 A seguir um pedaço de código em JavaScript que implementa o uso da estrutura de repetição **para**:
 
