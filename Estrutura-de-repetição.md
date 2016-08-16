@@ -91,6 +91,9 @@ negativo ou se é igual a 0 (zero).
 Determinar em que dia desse mês ocorreu a maior venda e qual foi a quantidade de discos vendida nesse dia.
 1. Faça um algoritmo que recebe como entrada de dados o número n de estudantes de uma turma de Fundamentos de Lógica e Programação de Computadores 2 e suas notas de primeira prova, determinar a maior e a menor nota obtidas por essa turma, onde a nota mínima é 0 e a nota máxima é 100.
 
+### Gabarito
+[Respostas](https://github.com/rsdevigo/apostila-fundamentos-prog-2/tree/master/gabarito/estrutura_repeticao)
+
 ## Para (for)
 
 O formato geral da estrutura de repetição **para** é como o fluxograma a seguir:
