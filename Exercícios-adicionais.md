@@ -11,6 +11,19 @@ Para as ``t`` linhas seguintes são os casos de testes que são descritos usando
 ### Saída
 Para cada caso de teste a saída consiste num número real representando a média de cachorro quentes por participantes.
 
+### Resposta
+```javascript
+var t;
+
+t = +prompt('Digite o número de campeonatos');
+
+for (var i = 1; i <= t; i = i + 1) {
+ var H = +prompt('Digite o número de hot dogs consumido no campeonato '+i);
+ var P = +prompt('Digite o número de participantes no campeonato '+i);
+ alert(H/P);
+}
+```
+
 ## Cubo sujo
 
 Chandan deu a seu filho um cubo com o lado medindo N. O cubo de ``N x N x N`` é feito de cubos medindo ``1 X 1 X 1``.
@@ -41,4 +54,25 @@ Não há espaço ou buraco entre dois cubos menores, ou seja, um cubo com lado 3
 ```Javascript
 //Entrada: N = 3
 //Saída: 26
+```
+
+## RSA
+
+Shamir é um garoto muito esperto, sabe-se que ele gosta de cifrar suas mensagens, normalmente utilizando a [Cifra de Cesar](https://pt.wikipedia.org/wiki/Cifra_de_C%C3%A9sar), mas ultimamente suas mensagens para seu crush foram descobertos pelo seu maior concorrente. Decidido em criar uma forma melhor de cifrar suas mensagens ele inventou um algoritmo que segundo ele é totalmente seguro. Shamir é bom em matemática, mas para o algoritmo funcionar ele deve ter em mãos dois números primos grandes, mas como ele sabe e você sabe testar se um número é primo ou não é um tarefa difícil de se realizar manualmente, então Shamir pediu ajuda para você, criar um programa que o usuário entre com um número e o programa deve responder se esse número é primo ou não.
+
+### Entrada
+A entrada consiste em um número N.
+
+### Saída
+A saída consiste em dizer se o número é primo ou não.
+
+### Exemplo
+```Javascript
+//Entrada: N = 1
+//Saída: Não é primo
+```
+
+```Javascript
+//Entrada: N = 3
+//Saída: É primo
 ```
