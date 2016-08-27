@@ -76,3 +76,38 @@ A saída consiste em dizer se o número é primo ou não.
 //Entrada: N = 3
 //Saída: É primo
 ```
+
+## Cangurus Loucos
+
+Pequeno Jhool é um treinador canguru de renome mundial . Ele agora vive na Austrália , e está treinando cangurus para o seu projeto de pesquisa sobre futebol móvel. ( Não sabemos a conexão , também.) Enfim, para que o projeto seja concluído, ele observa cangurus há muito tempo - porque ele quer descobrir a contagem de saltos para vários cangurus que ele treina.
+
+Agora, ele faz com que um canguru fique no ponto de partida, e ensina ele saltar até o ponto final - dada a distância dos saltos de um canguru em particular, descobrir o número de saltos que ele levaria entre o ponto de partida para o ponto final. Tanto o ponto de partida e o ponto final são inclusivas.
+
+Nota: Ele só vai saltar nas posições que são múltiplos da distância dos saltos.
+
+### Entrada
+A entrada consiste em 3 números, ``A``, ``B`` e ``M``.
+* ``A`` : O ponto de partida.
+* ``B`` : O ponto de chegada.
+* ``M`` : A distância de cada salto.
+### Saída
+A saída consiste no número de saltos que o canguru deu entre o ponto ``A`` e ``B``.
+
+### Exemplo
+```Javascript
+//Entrada: A = 1 B = 10 e M = 2
+//Saída: 5
+//Por que entre 1 e 10 possuímos 5 múltiplos de 2
+```
+
+```Javascript
+//Entrada: A = 5 B = 10 e M = 3
+//Saída: 2
+//Por que entre 5 e 10 possuímos 2 múltiplos de 3
+```
+
+```Javascript
+//Entrada: A = 7 B = 9 e M = 5
+//Saída: 0
+//Por que entre 7 e 9 possuímos 0 múltiplos de 5
+```
