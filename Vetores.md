@@ -73,10 +73,12 @@ A solução dada no algoritmo acima está correta, uma vez que, dado 5 notas, ca
 ## Definição
 
 Um vetor, é uma estrutura de armazenamento de dados, que parece com uma coleção de valores que podem ser acessados individualmente, a partir de uma mesma variável.
-IMagem do vetor
+
+![Um Vetor](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/vetores.png)
 
 A cada posição de um vetor é associado um índice:
-Imagem do vetor com posições
+
+![Posições de um Vetor](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/vetores2.png)
 
 * O índice do primeiro elemento é 0 e tem valor 5
 * O índice do segundo elemento é 0 e tem valor 7
