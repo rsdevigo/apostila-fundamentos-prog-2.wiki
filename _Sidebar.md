@@ -4,4 +4,6 @@
     * [Enquanto (while)](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/Estrutura-de-repeti%C3%A7%C3%A3o#enquanto-while)
     * [Gabarito](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/Estrutura-de-repeti%C3%A7%C3%A3o#gabarito)
     * [Para(for)](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/Estrutura-de-repeti%C3%A7%C3%A3o#para-for)
+ * [Vetores](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/Vetores)
  * [Exercícios adicionais](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/Exerc%C3%ADcios-adicionais)
+ * [OBI](https://github.com/rsdevigo/apostila-fundamentos-prog-2/wiki/OBI)
