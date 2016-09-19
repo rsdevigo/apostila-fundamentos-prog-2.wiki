@@ -80,11 +80,11 @@ A cada posição de um vetor é associado um índice:
 
 ![Posições de um Vetor](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/vetores2.png)
 
-  * O índice do primeiro elemento é 0 e tem valor 7
-  * O índice do segundo elemento é 1 e tem valor 8
-  * O índice do terceiro elemento é 2 e tem valor 5
-  * O índice do quarto elemento é 3 e tem valor 8
-  * O índice do quarto elemento é 4 e tem valor 10
+* O índice do primeiro elemento é 0 e tem valor 7
+* O índice do segundo elemento é 1 e tem valor 8
+* O índice do terceiro elemento é 2 e tem valor 5
+* O índice do quarto elemento é 3 e tem valor 8
+* O índice do quarto elemento é 4 e tem valor 10
 
 ### Declaração de um vetor
 ```javascript
@@ -268,6 +268,7 @@ alert("Menores ou iguais a média: "+menores);
 ```
 
 ## Exercícios
+
 1. Dada uma seqüência de n números inteiros, com 1 6 n 6 100, imprimi-la em ordem inversa à de leitura.
 1. Uma prova consta de 30 questões, cada uma com cinco alternativas identificadas pelas letras A, B, C, D e E. Dado o cartão gabarito da prova e o cartão de respostas de n estudantes, com 1 6 n 6 100, computar o número de acertos de cada um dos estudantes.
 1. Tentando descobrir se um dado era viciado, um dono de cassino o lançou n vezes. Dados os n resultados dos lançamentos, determinar o número de ocorrências de cada face.
