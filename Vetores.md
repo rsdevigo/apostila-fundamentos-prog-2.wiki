@@ -80,10 +80,11 @@ A cada posição de um vetor é associado um índice:
 
 ![Posições de um Vetor](https://github.com/rsdevigo/apostila-fundamentos-prog-2/blob/master/vetores2.png)
 
-* O índice do primeiro elemento é 0 e tem valor 5
-* O índice do segundo elemento é 0 e tem valor 7
-* O índice do terceiro elemento é 0 e tem valor 3
-* O índice do quarto elemento é 0 e tem valor 1
+  * O índice do primeiro elemento é 0 e tem valor 7
+  * O índice do segundo elemento é 1 e tem valor 8
+  * O índice do terceiro elemento é 2 e tem valor 5
+  * O índice do quarto elemento é 3 e tem valor 8
+  * O índice do quarto elemento é 4 e tem valor 10
 
 ### Declaração de um vetor
 ```javascript
