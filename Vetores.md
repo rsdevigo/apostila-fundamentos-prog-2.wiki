@@ -174,6 +174,13 @@ for (var i = 0; i < notas.length; i++) {
 }
 ```
 
+### Ordenando os valores de um vetor
+```javascript
+var notas = [3, 2, 15, 7];
+notas.sort();
+alert(notas); // 2, 3, 7, 15
+```
+
 ## Observações
 
 Até agora vimos operações com vetores de 1 dimensão, mas os vetores podem ser de 1, 2, 3 até ``N`` dimensões. O que se altera para o seu acesso e operações é que para referenciar um elemento do vetor é necessário utilizar mais de um índice. Como o código a seguir, onde é criado um vetor de 2 dimensões para guardar um mapa de campo minado:
@@ -269,8 +276,8 @@ alert("Menores ou iguais a média: "+menores);
 
 ## Exercícios
 
-1. Dada uma seqüência de n números inteiros, com 1 6 n 6 100, imprimi-la em ordem inversa à de leitura.
-1. Uma prova consta de 30 questões, cada uma com cinco alternativas identificadas pelas letras A, B, C, D e E. Dado o cartão gabarito da prova e o cartão de respostas de n estudantes, com 1 6 n 6 100, computar o número de acertos de cada um dos estudantes.
+1. Dada uma seqüência de n números inteiros, com 1 <= n <= 100, imprimi-la em ordem inversa à de leitura.
+1. Uma prova consta de 30 questões, cada uma com cinco alternativas identificadas pelas letras A, B, C, D e E. Dado o cartão gabarito da prova e o cartão de respostas de n estudantes, com 1 <= n <= 100, computar o número de acertos de cada um dos estudantes.
 1. Tentando descobrir se um dado era viciado, um dono de cassino o lançou n vezes. Dados os n resultados dos lançamentos, determinar o número de ocorrências de cada face.
 1. Um jogador viciado de cassino deseja fazer um levantamento estatístico simples sobre uma roleta. Para isso, ele fez n lançamentos nesta roleta. Sabendo que uma roleta contém 37 números (de 0 a 36), calcular a freqüência de cada número desta roleta nos n lançamentos realizados.
 1. Dizemos que uma seqüência de n elementos, com n par, é balanceada se as seguintes somas são todas iguais:
@@ -282,4 +289,4 @@ alert("Menores ou iguais a média: "+menores);
   Exemplo:
   2 12 3 6 16 15 é uma seqüência balanceada, pois 16 + 2 = 15 + 3 = 12 + 6.
 
-  Dados n (n par e 0 6 n 6 100) e uma seqüência de n números inteiros, verificar se essa seqüência é balanceada.
+  Dados n (n par e 0 <= n <= 100) e uma seqüência de n números inteiros, verificar se essa seqüência é balanceada.
